@@ -22,6 +22,15 @@ Note that old versions of the Magisk modules are now in the sub directory [archi
 
 ---
 
+**Update 22.12.2026**
+
+There is now a separate GitHub repository with the files for the **Magisk Module with DebugTools**:
+
+https://github.com/bnsmb/Magisk-Module-with-Debug-tools
+
+The GitHub repository also contains the ZIP file with the Magisk Module
+
+
 **Update 21.12.2026**
 
 There is now a separate GitHub repository with the files for the **Magisk Module with Network tools**:
