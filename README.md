@@ -23,7 +23,7 @@ Note that old versions of the Magisk modules are now in the sub directory [archi
 ---
 **Update 23.12.2026**
 
-There is now a separate GitHub repository with the files for the **Magisk Module with comression tools**
+There is now a separate GitHub repository with the files for the **Magisk Module with comression tools**:
 
 https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android
 
