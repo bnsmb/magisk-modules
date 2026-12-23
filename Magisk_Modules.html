@@ -9,7 +9,7 @@
     <br>
     <h1 align="center"><a name="mozTocId825032" class="mozTocH1"></a>
       Magisk Modules</h1>
-    <div align="center"><b>Last Update: <a href="#History">21.12.2026</a></b><br>
+    <div align="center"><b>Last Update: <a href="#History">23.12.2026</a></b><br>
     </div>
     <br>
     <hr size="2" width="100%">
@@ -194,6 +194,86 @@
     <details>
       <summary><b>Changelog </b></summary>
       <br>
+      <br>
+      <br>
+      <b>23.12.2026</b><br>
+      <br>
+      updated the documentation for the <a
+        href="#Documentation_for_the_Magisk_Module_with_the_compression_tools">Magisk
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        Module with the compression tools</a> (see also <a
+href="#history_of_Documentation_for_the_Magisk_Module_with_the_compression_tools">here</a>)&nbsp;&nbsp;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <br>
+      <br>
+      <b>22.12.2026</b><br>
+      <br>
+      updated the documentation for the <a
+        href="#Documentation_for_the_Magisk_Module_with_my_scripts">Magisk
+
+
+
+
+
+
+
+
+
+
+        Module with my scripts</a> (see also <a
+        href="#history_of_Documentation_for_the_Magisk_Module_with_my_scripts">here</a>)
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <br>
       <br>
       <br>
       <b>21.12.2026</b><br>
@@ -668,13 +748,7 @@ href="#history_of_Documentation_for_the_Magisk_Module_with_the_compression_tools
       <b>09.10.2026</b><br>
       <br>
       updated the documentation for the <a
-href="file:///data/www/myhomepage/htdocs/Magisk_Modules.html#Documentation_for_the_Magisk_Module_with_gcc">Magisk
-
-
-
-
-
-
+        href="#Documentation_for_the_Magisk_Module_with_gcc">Magisk
         Module with gcc</a> (see also <a
         href="#history_of_Documentation_for_the_Magisk_Module_with_gcc">here</a>)
       &nbsp;&nbsp; <br>
@@ -2945,7 +3019,7 @@ href="#history_of_Documentation_for_the_Magisk_Module_with_the_compression_tools
     </details>
     ---- <br>
     &nbsp;&nbsp; <br>
-    &nbsp;&nbsp; <br>
+    &nbsp; <br>
     <hr size="2" width="100%">
     <h2><a name="mozTocId119286" class="mozTocH2"></a><a
         name="Implementation_details_for_all_Magisk_Modules"></a><a
@@ -3004,7 +3078,7 @@ href="https://xdaforums.com/t/module-magisk-modules-with-unix-binaries-compiled-
       <br>
       <b>/data/local/tmp/trace</b><br>
       <br>
-      also exists, all scripts are executed with "<b>set -x</b>". s<br>
+      also exists, all scripts are executed with "<b>set -x</b>". <br>
       <br>
       <br>
       To create your own Magisk Modules you might use my template for
@@ -14660,586 +14734,16 @@ href="https://xdaforums.com/t/module-a-magisk-module-with-compression-tools.4797
       contain various programs to compress files compiled for <b>arm64</b>
       CPUs.<br>
       <br>
-      As of <b>24.11.2026</b> the Magisk Module contains these
-      binaries:<br>
+      Since <b>version 2.0.0</b> this Magisk Module is maintained in
+      the GitHub repository<br>
       <br>
-      <table width="100%" cellspacing="2" cellpadding="2" border="1">
-        <tbody>
-          <tr>
-            <td valign="top"><b>Tool</b><b><br>
-              </b></td>
-            <td valign="top"><b>version</b><br>
-            </td>
-            <td valign="top"><b>executables in the module</b><b><br>
-              </b></td>
-            <td valign="top"><b>URL</b><b><br>
-              </b></td>
-            <td valign="top"><b>initial added in </b><b><br>
-              </b><b>version</b><b><br>
-              </b></td>
-            <td valign="top"><b>Comment</b><b><br>
-              </b></td>
-          </tr>
-          <tr>
-            <td valign="top">gnuzip </td>
-            <td valign="top">1.15<br>
-            </td>
-            <td valign="top">gzip <br>
-              gunzip <br>
-              gzexe <br>
-              zcat (shell script)<br>
-              zcmp (shell script)<br>
-              zdiff (shell script) <br>
-              zegrep (shell script) <br>
-              zfgrep (shell script) <br>
-              zforce (shell script) <br>
-              zgrep (shell script) <br>
-              zmore (shell script) <br>
-              znew (shell script)</td>
-            <td valign="top"><a href="https://ftp.gnu.org/gnu/gzip/"
-                target="_blank" moz-do-not-send="true">https://ftp.gnu.org/gnu/gzip/</a></td>
-            <td valign="top">1.0.0<br>
-            </td>
-            <td valign="top"><br>
-            </td>
-          </tr>
-          <tr>
-            <td valign="top">xz<br>
-            </td>
-            <td valign="top">5.83<br>
-            </td>
-            <td valign="top">xz<br>
-            </td>
-            <td valign="top"><a
-                href="https://github.com/tukaani-project/xz"
-                target="_blank" moz-do-not-send="true">https://github.com/tukaani-project/xz</a></td>
-            <td valign="top">1.0.0</td>
-            <td valign="top"><br>
-            </td>
-          </tr>
-          <tr>
-            <td valign="top">7-Zip (z) <br>
-            </td>
-            <td valign="top">26.06</td>
-            <td valign="top">7zz-26.06<br>
-              7zz_26.06_static<br>
-            </td>
-            <td valign="top"><a href="https://www.7-zip.org"
-                target="_blank" moz-do-not-send="true">https://www.7-zip.org</a></td>
-            <td valign="top">1.0.0</td>
-            <td valign="top">7zz is a symbolic link for <b>7zz-26.06</b>&nbsp;
-
-
-
-
-
-              <br>
-              <br>
-              Supported formats:<br>
-              <br>
-              <details>
-                <summary><b>7zz i</b></summary>
-                <br>
-                <samp>ASUS_I006D:/data/local/tmp/develop/7z2604 $ date<br>
-                  <b>Sat Oct 10 14:46:31 CEST 2026</b><br>
-                  ASUS_I006D:/data/local/tmp/develop/7z2604 $ <b>7zz i</b><br>
-                  <br>
-                  7-Zip (z) 26.04 (arm64) : Copyright (c) 1999-2026 Igor
-                  Pavlov : 2026-10-05<br>
-                  &nbsp;64-bit arm_v:8-A locale=C.UTF-8 Threads:8
-                  OPEN_MAX:32768<br>
-                  <br>
-                  <br>
-                  Formats:<br>
-                  &nbsp;&nbsp; C...F..........c.a.m+..&nbsp;
-                  7z&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  7z&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  7 z BC AF ' 1C<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  APFS&nbsp;&nbsp;&nbsp;&nbsp; apfs
-                  img&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; offset=32 N X S B 00<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  APM&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  apm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  E R<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  Ar&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ar a deb udeb
-                  lib ! &lt; a r c h &gt; 0A<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  Arj&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  arj&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  ` EA<br>
-                  &nbsp;&nbsp;&nbsp; K.....O.....X.........&nbsp;
-                  Base64&nbsp;&nbsp;
-                  b64&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  <br>
-                  &nbsp;&nbsp;&nbsp; ......O...............&nbsp;
-                  COFF&nbsp;&nbsp;&nbsp;&nbsp;
-                  obj&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  <br>
-                  &nbsp;&nbsp;&nbsp; ...F..................&nbsp;
-                  Cab&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  cab&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  M S C F 00 00 00 00<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  Chm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; chm chi chq chw I T
-                  S F 03 00 00 00 ` 00 00 00<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  Compound msi msp msm doc xls ppt aaf D0 CF 11 E0 A1 B1
-                  1A E1<br>
-                  &nbsp;&nbsp;&nbsp; ....M.................&nbsp;
-                  Cpio&nbsp;&nbsp;&nbsp;&nbsp;
-                  cpio&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  0 7 0 7 0&nbsp; ||&nbsp; C7 q&nbsp; ||&nbsp; q C7<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  CramFS&nbsp;&nbsp;
-                  cramfs&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  offset=16 C o m p r e s s e d 20 R O M F S<br>
-                  &nbsp;&nbsp;&nbsp; .....G..B.............&nbsp;
-                  Dmg&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  dmg&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  k o l y 00 00 00 04 00 00 02 00<br>
-                  &nbsp;&nbsp;&nbsp; .........E............&nbsp;
-                  ELF&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  elf&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  E L F<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  Ext&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ext ext2 ext3 ext4
-                  img offset=1080 S EF<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  FAT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; fat
-                  img&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; offset=510 U
-                  AA<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  FLV&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  flv&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  F L V 01<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  GPT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; gpt
-                  mbr&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; offset=512 E F
-                  I 20 P A R T 00 00 01 00<br>
-                  &nbsp;&nbsp;&nbsp; ....M.................&nbsp;
-                  HFS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; hfs
-                  hfsx&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; offset=1024 B
-                  D&nbsp; ||&nbsp; H + 00 04&nbsp; ||&nbsp; H X 00 05<br>
-                  &nbsp;&nbsp;&nbsp; ...F..................&nbsp;
-                  Hxs&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; hxs hxi hxr hxq hxw
-                  lit I T O L I T L S 01 00 00 00 ( 00 00 00<br>
-                  &nbsp;&nbsp;&nbsp; ......O...............&nbsp;
-                  IHex&nbsp;&nbsp;&nbsp;&nbsp;
-                  ihex&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  <br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  Iso&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; iso
-                  img&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; offset=32769 C
-                  D 0 0 1<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  LP&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; lpimg
-                  img&nbsp;&nbsp;&nbsp;&nbsp; offset=4096 g D l a 4 00
-                  00 00<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  Lzh&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; lzh
-                  lha&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; offset=2 - l h<br>
-                  &nbsp;&nbsp;&nbsp; .......P..............&nbsp;
-                  MBR&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  mbr&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  <br>
-                  &nbsp;&nbsp;&nbsp; ....M....E............&nbsp;
-                  MachO&nbsp;&nbsp;&nbsp;
-                  macho&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  CE FA ED FE&nbsp; ||&nbsp; CF FA ED FE&nbsp; ||&nbsp;
-                  FE ED FA CE&nbsp; ||&nbsp; FE ED FA CF<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  MsLZ&nbsp;&nbsp;&nbsp;&nbsp;
-                  mslz&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  S Z D D 88 F0 ' 3 A<br>
-                  &nbsp;&nbsp;&nbsp; ....M.................&nbsp;
-                  Mub&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  mub&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  CA FE BA BE 00 00 00&nbsp; ||&nbsp; B9 FA F1 0E<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  NTFS&nbsp;&nbsp;&nbsp;&nbsp; ntfs
-                  img&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; offset=3 N T F S 20
-                  20 20 20 00<br>
-                  &nbsp;&nbsp;&nbsp; ...F.G................&nbsp;
-                  Nsis&nbsp;&nbsp;&nbsp;&nbsp;
-                  nsis&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  offset=4 EF BE AD DE N u l l s o f t I n s t<br>
-                  &nbsp;&nbsp;&nbsp; .........E............&nbsp;
-                  PE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; exe dll
-                  sys&nbsp;&nbsp; M Z<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  Ppmd&nbsp;&nbsp;&nbsp;&nbsp;
-                  pmd&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  8F AF AC 84<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  QCOW&nbsp;&nbsp;&nbsp;&nbsp; qcow qcow2 qcow2c Q F I
-                  FB 00 00 00<br>
-                  &nbsp;&nbsp;&nbsp; ...F..................&nbsp;
-                  Rar&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; rar
-                  r00&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; R a r ! 1A 07
-                  00<br>
-                  &nbsp;&nbsp;&nbsp; ...F..................&nbsp;
-                  Rar5&nbsp;&nbsp;&nbsp;&nbsp; rar
-                  r00&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; R a r ! 1A 07
-                  01 00<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  Rpm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  rpm&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  ED AB EE DB<br>
-                  &nbsp;&nbsp;&nbsp; K.....................&nbsp;
-                  SWF&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  swf&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  F W S<br>
-                  &nbsp;&nbsp;&nbsp; ....M.................&nbsp;
-                  SWFc&nbsp;&nbsp;&nbsp;&nbsp; swf (~.swf)&nbsp;&nbsp; C
-                  W S&nbsp; ||&nbsp; Z W S<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  Sparse&nbsp;&nbsp; simg
-                  img&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : FF &amp; ED 01 00<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  Split&nbsp;&nbsp;&nbsp;
-                  001&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  <br>
-                  &nbsp;&nbsp;&nbsp; ....M.................&nbsp;
-                  SquashFS squashfs&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; h s q
-                  s&nbsp; ||&nbsp; s q s h&nbsp; ||&nbsp; s h s q&nbsp;
-                  ||&nbsp; q s h s<br>
-                  &nbsp;&nbsp;&nbsp; .........E............&nbsp;
-                  TE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  te&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  V Z<br>
-                  &nbsp;&nbsp;&nbsp; ...FM.................&nbsp;
-                  UEFIc&nbsp;&nbsp;&nbsp;
-                  scap&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  BD 86 f ; v 0D 0 @ B7 0E B5 Q 9E / C5 A0&nbsp;
-                  ||&nbsp; 8B A6 &lt; J # w FB H 80 = W 8C C1 FE C4
-                  M&nbsp; ||&nbsp; B9 82 91 S B5 AB 91 C B6 9A E3 A9 C
-                  F7 / CC<br>
-                  &nbsp;&nbsp;&nbsp; ...FM.................&nbsp;
-                  UEFIf&nbsp;&nbsp;&nbsp;
-                  uefif&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  offset=16 D9 T 93 z h 04 J D 81 CE 0B F6 17 D8 90
-                  DF&nbsp; ||&nbsp; x E5 8C 8C = 8A 1C O 99 5 89 a 85 C3
-                  - D3<br>
-                  &nbsp;&nbsp;&nbsp; ....M.O...............&nbsp;
-                  Udf&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; udf iso
-                  img&nbsp;&nbsp; offset=32768 00 B E A 0 1 01 00&nbsp;
-                  ||&nbsp; 01 C D 0 0 1<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  VDI&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  vdi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  offset=64&nbsp; 10 DA BE<br>
-                  &nbsp;&nbsp;&nbsp; .....G................&nbsp;
-                  VHD&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  vhd&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  c o n e c t i x 00 00 00<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  VHDX&nbsp;&nbsp;&nbsp;&nbsp; vhdx
-                  avhdx&nbsp;&nbsp;&nbsp; v h d x f i l e<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  VMDK&nbsp;&nbsp;&nbsp;&nbsp;
-                  vmdk&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  K D M V<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  Xar&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; xar pkg
-                  xip&nbsp;&nbsp; x a r ! 00<br>
-                  &nbsp;&nbsp;&nbsp; ......................&nbsp;
-                  Z&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; z taz
-                  (.tar)&nbsp; 1F 9D<br>
-                  &nbsp;&nbsp; CK.....................&nbsp;
-                  bzip2&nbsp;&nbsp;&nbsp; bz2 bzip2 tbz2 (.tar) tbz
-                  (.tar) B Z h<br>
-                  &nbsp;&nbsp; CK.................m+..&nbsp;
-                  gzip&nbsp;&nbsp;&nbsp;&nbsp; gz gzip tgz (.tar) tpz
-                  (.tar) apk (.tar) 1F 8B 08<br>
-                  &nbsp;&nbsp;&nbsp; K.....O...............&nbsp;
-                  lzma&nbsp;&nbsp;&nbsp;&nbsp;
-                  lzma&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  <br>
-                  &nbsp;&nbsp;&nbsp; K.....................&nbsp;
-                  lzma86&nbsp;&nbsp;
-                  lzma86&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <br>
-                  &nbsp;&nbsp; C......O...LH......m+..&nbsp;
-                  tar&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; tar
-                  ova&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; offset=257 u s
-                  t a r<br>
-                  &nbsp;&nbsp; C.SN.......LH..c.a.m+..&nbsp;
-                  wim&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; wim swm esd ppkg M S
-                  W I M 00 00 00<br>
-                  &nbsp;&nbsp; CK.....................&nbsp;
-                  xz&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; xz txz (.tar)
-                  FD 7 z X Z 00<br>
-                  &nbsp;&nbsp; C...FMG........c.a.m+..&nbsp;
-                  zip&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; zip z01 zipx jar xpi
-                  odt ods docx xlsx epub ipa apk appx P K 03 04&nbsp;
-                  ||&nbsp; P K 05 06&nbsp; ||&nbsp; P K 06 06&nbsp;
-                  ||&nbsp; P K 07 08 P K&nbsp; ||&nbsp; P K 0 0 P K<br>
-                  &nbsp;&nbsp;&nbsp; K.....................&nbsp;
-                  zstd&nbsp;&nbsp;&nbsp;&nbsp; zst tzst (.tar) ( B5 / FD<br>
-                  &nbsp;&nbsp; CK.....O.....XC........&nbsp;
-                  Hash&nbsp;&nbsp;&nbsp;&nbsp; sha256 sha512 sha384
-                  sha224 sha512-224 sha512-256 sha3-224 sha3-256
-                  sha3-384 sha3-512 sha1 sha2 sha3 sha md5 blake2s
-                  blake2b blake2sp xxh64 crc32 crc64 cksum asc <br>
-                  <br>
-                  Codecs:<br>
-                  &nbsp;&nbsp; 4ED&nbsp;&nbsp; 303011B BCJ2<br>
-                  &nbsp;&nbsp;&nbsp; EDF&nbsp; 3030103 BCJ<br>
-                  &nbsp;&nbsp;&nbsp; EDF&nbsp; 3030205 PPC<br>
-                  &nbsp;&nbsp;&nbsp; EDF&nbsp; 3030401 IA64<br>
-                  &nbsp;&nbsp;&nbsp; EDF&nbsp; 3030501 ARM<br>
-                  &nbsp;&nbsp;&nbsp; EDF&nbsp; 3030701 ARMT<br>
-                  &nbsp;&nbsp;&nbsp; EDF&nbsp; 3030805 SPARC<br>
-                  &nbsp;&nbsp;&nbsp;
-                  EDF&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A ARM64<br>
-                  &nbsp;&nbsp;&nbsp;
-                  EDF&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; B RISCV<br>
-                  &nbsp;&nbsp;&nbsp; EDF&nbsp;&nbsp;&nbsp; 20302 Swap2<br>
-                  &nbsp;&nbsp;&nbsp; EDF&nbsp;&nbsp;&nbsp; 20304 Swap4<br>
-                  &nbsp;&nbsp;&nbsp; ED&nbsp;&nbsp;&nbsp;&nbsp; 40202
-                  BZip2<br>
-                  &nbsp;&nbsp;&nbsp;
-                  ED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 0
-                  Copy<br>
-                  &nbsp;&nbsp;&nbsp; ED&nbsp;&nbsp;&nbsp;&nbsp; 40109
-                  Deflate64<br>
-                  &nbsp;&nbsp;&nbsp; ED&nbsp;&nbsp;&nbsp;&nbsp; 40108
-                  Deflate<br>
-                  &nbsp;&nbsp;&nbsp;
-                  EDF&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3 Delta<br>
-                  &nbsp;&nbsp;&nbsp;
-                  ED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 21 LZMA2<br>
-                  &nbsp;&nbsp;&nbsp; ED&nbsp;&nbsp;&nbsp;&nbsp; 30101
-                  LZMA<br>
-                  &nbsp;&nbsp;&nbsp; ED&nbsp;&nbsp;&nbsp;&nbsp; 30401
-                  PPMD<br>
-                  &nbsp;&nbsp;&nbsp;&nbsp; D&nbsp;&nbsp;&nbsp;&nbsp;
-                  40301 Rar1<br>
-                  &nbsp;&nbsp;&nbsp;&nbsp; D&nbsp;&nbsp;&nbsp;&nbsp;
-                  40302 Rar2<br>
-                  &nbsp;&nbsp;&nbsp;&nbsp; D&nbsp;&nbsp;&nbsp;&nbsp;
-                  40303 Rar3<br>
-                  &nbsp;&nbsp;&nbsp;&nbsp; D&nbsp;&nbsp;&nbsp;&nbsp;
-                  40305 Rar5<br>
-                  &nbsp;&nbsp;&nbsp; EDF&nbsp; 6F10701 7zAES<br>
-                  &nbsp;&nbsp;&nbsp; EDF&nbsp; 6F00181 AES256CBC<br>
-                  <br>
-                  Hashers:<br>
-                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 CRC32<br>
-                  &nbsp;&nbsp;&nbsp;&nbsp;
-                  16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 208 MD5<br>
-                  &nbsp;&nbsp;&nbsp;&nbsp;
-                  20&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 201 SHA1<br>
-                  &nbsp;&nbsp;&nbsp;&nbsp;
-                  32&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A SHA256<br>
-                  &nbsp;&nbsp;&nbsp;&nbsp;
-                  32&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 231 SHA3-256<br>
-                  &nbsp;&nbsp;&nbsp;&nbsp;
-                  48&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 222 SHA384<br>
-                  &nbsp;&nbsp;&nbsp;&nbsp;
-                  64&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 223 SHA512<br>
-                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 211 XXH64<br>
-                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                  8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4 CRC64<br>
-                  &nbsp;&nbsp;&nbsp;&nbsp;
-                  32&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 202 BLAKE2sp<br>
-                  ASUS_I006D:/data/local/tmp/develop/7z2604 $ <br>
-                  <br>
-                </samp><samp></samp>&nbsp;<br>
-              </details>
-              <br>
-              <b>7zz_26.04_static </b>is the statically linked binary<br>
-              <br>
-            </td>
-          </tr>
-          <tr>
-            <td valign="top">bzip2<br>
-            </td>
-            <td valign="top">1.08<br>
-            </td>
-            <td valign="top">bzip2<br>
-              bzip2recover<br>
-              bzgrep (shell script)<br>
-              bzdiff (shell script)</td>
-            <td valign="top"><a href="https://sourceware.org/bzip2"
-                target="_blank" moz-do-not-send="true">https://sourceware.org/bzip2</a></td>
-            <td valign="top">1.0.0</td>
-            <td valign="top"><br>
-            </td>
-          </tr>
-          <tr>
-            <td valign="top">zip<br>
-              <br>
-              <br>
-            </td>
-            <td valign="top">3.0<br>
-            </td>
-            <td valign="top">zip<br>
-              zipcloak<br>
-              zipnote<br>
-              zipsplit<br>
-            </td>
-            <td valign="top"><a
-                href="https://infozip.sourceforge.net/Zip.html"
-                target="_blank" moz-do-not-send="true">https://infozip.sourceforge.net/Zip.html</a></td>
-            <td valign="top">1.0.0</td>
-            <td valign="top"><br>
-            </td>
-          </tr>
-          <tr>
-            <td valign="top">unzip<br>
-              <br>
-            </td>
-            <td valign="top">6.0<br>
-            </td>
-            <td valign="top">unzip<br>
-              unzipsfx</td>
-            <td valign="top"><a
-                href="https://infozip.sourceforge.net/UnZip.html"
-                target="_blank" moz-do-not-send="true">https://infozip.sourceforge.net/UnZip.html</a></td>
-            <td valign="top">1.0.0</td>
-            <td valign="top"><br>
-            </td>
-          </tr>
-          <tr>
-            <td valign="top">lz4<br>
-            </td>
-            <td valign="top">1.10.0<br>
-            </td>
-            <td valign="top">lz4<br>
-            </td>
-            <td valign="top"><a href="https://github.com/lz4/lz4"
-                target="_blank" moz-do-not-send="true">https://github.com/lz4/lz4</a></td>
-            <td valign="top">1.0.0</td>
-            <td valign="top"><br>
-            </td>
-          </tr>
-          <tr>
-            <td valign="top">zstd <br>
-            </td>
-            <td valign="top">1.6.0<br>
-            </td>
-            <td valign="top">zstd<br>
-              zstdcat<br>
-              zstdgrep<br>
-              zstdless<br>
-              zstdmt</td>
-            <td valign="top"><a href="https://github.com/facebook/zstd"
-                target="_blank" moz-do-not-send="true">https://github.com/facebook/zstd</a></td>
-            <td valign="top">1.0.0</td>
-            <td valign="top">zstd was build with legacy support<br>
-              <br>
-              The Magisk module also contains the binary <b>pzstd</b><br>
-            </td>
-          </tr>
-          <tr>
-            <td valign="top">lzop<br>
-            </td>
-            <td valign="top">1.04<br>
-            </td>
-            <td valign="top">lzop<br>
-            </td>
-            <td valign="top"><a href="https://www.lzop.org/"
-                target="_blank" moz-do-not-send="true">https://www.lzop.org/</a><br>
-              <a href="http://www.oberhumer.com/opensource/lzo/"
-                target="_blank" moz-do-not-send="true">http://www.oberhumer.com/opensource/lzo/</a></td>
-            <td valign="top">1.0.0</td>
-            <td valign="top"><br>
-            </td>
-          </tr>
-          <tr>
-            <td valign="top">compress<br>
-              <br>
-            </td>
-            <td valign="top">5.0<br>
-            </td>
-            <td valign="top">compress<br>
-              uncompress<br>
-            </td>
-            <td valign="top"><a
-                href="https://vapier.github.io/ncompress"
-                target="_blank" moz-do-not-send="true">https://vapier.github.io/ncompress</a></td>
-            <td valign="top">1.0.0</td>
-            <td valign="top"><br>
-            </td>
-          </tr>
-          <tr>
-            <td valign="top">unrar<br>
-            </td>
-            <td valign="top">7.3<br>
-            </td>
-            <td valign="top">unrar<br>
-            </td>
-            <td valign="top"><a
-                href="https://www.rarlab.com/rar_add.htm"
-                target="_blank">https://www.rarlab.com/rar_add.htm</a><br>
-              <br>
-            </td>
-            <td valign="top">1.1.1<br>
-            </td>
-            <td valign="top"><br>
-            </td>
-          </tr>
-          <tr>
-            <td valign="top">lzip<br>
-            </td>
-            <td valign="top">1.26<br>
-            </td>
-            <td valign="top">lzip<br>
-            </td>
-            <td valign="top"><a
-                href="https://www.nongnu.org/lzip/lzip.html"
-                target="_blank">https://www.nongnu.org/lzip/lzip.html</a><br>
-            </td>
-            <td valign="top">1.3.0<br>
-            </td>
-            <td valign="top"><br>
-            </td>
-          </tr>
-          <tr>
-            <td valign="top">pigz<br>
-            </td>
-            <td valign="top">2.8<br>
-            </td>
-            <td valign="top">pigz<br>
-            </td>
-            <td valign="top"><a href="https://zlib.net/pigz/"
-                target="_blank">https://zlib.net/pigz/</a><br>
-            </td>
-            <td valign="top">1.0.0<br>
-            </td>
-            <td valign="top"><br>
-            </td>
-          </tr>
-        </tbody>
-      </table>
+      <a
+href="https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android"
+        target="_blank">
+https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android</a><br>
       <br>
-      <br>
-      <br>
-      The executables are installed in <b>/system/bin</b>; all
-      executables for which there is already a version available via the
-      <b>PATH</b> variable are moved by the customization script to the
-      directory <b>/system/bin/compression_tools.</b><br>
-      <br>
-      All dynamically linked binaries only use the standard libraries
-      from Android .<br>
-      <br>
-      To use one of the executables without installing the Magisk Module
-      extrcat the executable from the ZIP file and copy it to the phone,
-      example:<br>
-      <br>
-      <br>
-      <samp># extract the executable from the ZIP file<br>
-        #<br>
-        unzip -p compression_tools_1.3.0.zip system/bin/bzip2 &gt;bzip2</samp><samp><br>
-        <br>
-        # copy it to the phone<br>
-        #<br>
-      </samp><samp>adb push bzip2 /data/local/tmp </samp><samp><br>
-      </samp><samp>adb shell chmod 755 /data/local/tmp/bzip2</samp><samp><br>
+      See the readme in this GitHub repository for the documentation for
+      the Magisk Module.<samp><br>
       </samp><br>
     </details>
     &nbsp; <br>
@@ -15249,6 +14753,8 @@ name="history_of_Documentation_for_the_Magisk_Module_with_the_compression_tools"
       <summary><b>History of this entry</b></summary>
       <br>
       <br>
+      <b> 23.12.2026</b><br>
+      &nbsp; Adapted the documentation for the module version 2.0.0<br>
       <br>
       <b>10.10.2026</b><br>
       &nbsp; Adapted the documentation for the module version 1.3.7<br>
@@ -15617,46 +15123,15 @@ href="https://xdaforums.com/t/module-magisk-module-with-debug-tools-for-android.
       contains some binaries and scripts for trouble shooting issues in
       Android in an adb or ssh shell.<br>
       <br>
-      All binaries are compiled for <b>arm64</b> CPUs and either
-      statically linked or dynamically linked only for the standard
-      Android OS libraries.<br>
       <br>
-      The binaries are in the directory <b>/system/usr/bin</b> and for
-      most of them there is a symbolic link in the directory <b>/system/bin</b>.<br>
+      Since <b>version 9.3.4.20</b> this Magisk Module is maintained in
+      the GitHub repository<br>
       <br>
-      Since <b>21.12.2026</b> this Magisk Module is maintained in
-      repository on GitHub:<br>
+      <a target="_blank"
+        href="https://github.com/bnsmb/Magisk-Module-with-Debug-toools">https://github.com/bnsmb/Magisk-Module-with-Debug-toools</a><br>
       <br>
-      <a href="https://github.com/bnsmb/Magisk-Module-with-Debug-toools"
-        target="_blank">https://github.com/bnsmb/Magisk-Module-with-Debug-toools</a><br>
-      <br>
-      <br>
-      The list of binaries and scripts in the Magisk Module can be found
-      in the README file in that repository. <br>
-      <br>
-      <br>
-      Some of the binaries from this Magisk Module are also available
-      for download here:<br>
-      <br>
-      <a href="https://bnsmb.de/files/public/Android/binaries_for_arm64"
-        target="_blank">https://bnsmb.de/files/public/Android/binaries_for_arm64</a><br>
-      <br>
-      and in this GitHub repository:<br>
-      <br>
-      <a href="https://github.com/bnsmb/binaries-for-Android"
-        target="_blank">https://github.com/bnsmb/binaries-for-Android/</a><br>
-      <br>
-      <br>
-      Tools for troubleshooting network issues are available in the <a
-        href="#Documentation_for_the_Magisk_Module_with">Magisk Module
-        with Network Tools</a>.<br>
-      <br>
-      Further scripts for maintaining Android are available in the <a
-        href="#magisk_module_with_myscripts"> Magisk Module with my
-        scripts</a>.<br>
-      <br>
-      <br>
-      <br>
+      See the readme in this GitHub repository for the documentation for
+      the Magisk Module.<br>
       <br>
     </details>
     <br>
@@ -22820,7 +22295,7 @@ href="https://xdaforums.com/t/guide-a-magisk-module-with-maintenance-scripts-for
       that I've written for Android. Some scripts can also be used in
       Linux.<br>
       <br>
-      This Magisk Module version <b>1.4.22</b> contains these scripts:<br>
+      This Magisk Module version <b>1.4.26</b> contains these scripts:<br>
       <br>
       <br>
       <table width="100%" cellspacing="2" cellpadding="2" border="1">
@@ -22921,6 +22396,21 @@ href="My_HowTos_for_Android.html#How_to_update_to_a_different_CustomROM_without_
                 to update to a different CustomROM without loosing data</a></td>
           </tr>
           <tr>
+            <td valign="top">android_explorer.sh<br>
+            </td>
+            <td valign="top">Android<br>
+            </td>
+            <td valign="top">no<br>
+            </td>
+            <td valign="top">0.0.4<br>
+            </td>
+            <td valign="top">this script collects config file and logs
+              from Android for trouble shooting<br>
+            </td>
+            <td valign="top"><br>
+            </td>
+          </tr>
+          <tr>
             <td valign="top">change_os_build_date.sh</td>
             <td valign="top">Android</td>
             <td valign="top">yes<br>
@@ -23010,7 +22500,7 @@ href="My_HowTos_for_Android.html#How_to_Install_an_OS_image_file_with_an_older_t
             <td valign="top">Android</td>
             <td valign="top">yes<br>
             </td>
-            <td valign="top">28.10.2026 /bs v1.6.0<br>
+            <td valign="top">v2.0.0<br>
             </td>
             <td valign="top">Maintain overlay mounts for the read-only
               filesystems in Android<br>
@@ -23847,10 +23337,24 @@ href="My_HowTos_for_Android.html#How_to_list_all_installed_modules_in_adb_sessio
             </td>
           </tr>
           <tr>
+            <td valign="top">myfile<br>
+            </td>
+            <td valign="top">Android<br>
+            </td>
+            <td valign="top">no<br>
+            </td>
+            <td valign="top">05.12.2026 1.0.1<br>
+            </td>
+            <td valign="top">Wrapper for file<br>
+            </td>
+            <td valign="top"><br>
+            </td>
+          </tr>
+          <tr>
             <td valign="top">myldd</td>
             <td valign="top">Android</td>
             <td valign="top">no</td>
-            <td valign="top">03.10.2026 2.2.1<br>
+            <td valign="top">05.12.2026 2.2.2<br>
             </td>
             <td valign="top">Wrapper for ldd<br>
             </td>
@@ -24607,6 +24111,12 @@ and
             <td valign="top">wrapper for "su - c "<br>
             </td>
             <td valign="top"><br>
+              see <a
+                href="My_HowTos_for_Android.html#Using_su_in_Magisk_29.0_or_newer">Using
+                su in Magisk 29.0 or new</a> and <a
+href="file:///data/www/myhomepage/htdocs/My_HowTos_for_Android.html#Using_su_in_Magisk_31.1_or_newer">Using
+                su in Magisk 31.1 or newer</a>&nbsp; <br>
+              <br>
             </td>
           </tr>
           <tr>
@@ -24771,6 +24281,9 @@ href="My_HowTos_for_Android.html#How_to_enable_adb_via_WiFi_with_a_fixed_TCP_por
       <summary><b>History of this entry</b></summary>
       <br>
       <br>
+      <b> 22.12.2026</b><br>
+      <br>
+      adapted the documentation for version 1.4.26 of the Magisk Module<br>
       <br>
       <b>30.10.2026</b><br>
       <br>
@@ -41059,7 +40572,7 @@ href="#Documentation_for_the_Magisk_Module_with_the_GNU_coreutils_written_in_RUS
           <tr>
             <td valign="top"><a name="DebugTools_MagiskModule"></a><a
                 moz-do-not-send="true"
-                href="/files/public/Android/DebugTools_9.3.4.19.zip">DebugTools_9.3.4.19.zip</a><br>
+                href="/files/public/Android/DebugTools_9.3.4.20.zip">DebugTools_9.3.4.20.zip</a><br>
               &nbsp;<br>
             </td>
             <td valign="top"><a
@@ -44250,7 +43763,7 @@ href="/My_HowTos_for_Android.html#How_to_use_a_log_host_within_the_Android_opera
               <br>
               <b>/system/usr/lib/util-linux-libraries</b> <br>
               <br>
-              <details open="">
+              <details>
                 <summary><b>Executables in the module</b></summary>
                 <br>
                 <samp>┌root@localhost:/data/mkuser/home/root<br>
@@ -45881,7 +45394,7 @@ href="/My_HowTos_for_Android.html#Howto_change_the_home_directory_for_the">here<
         <tr>
           <td valign="top"><a name="magisk_module_with_myscripts"></a><a
               moz-do-not-send="true"
-              href="/files/public/Android/myscripts_1.4.25.0.zip">myscripts_1.4.25.0.zip</a></td>
+              href="/files/public/Android/myscripts_1.4.26.0.zip">myscripts_1.4.26.0.zip</a></td>
           <td valign="top"><a href="https://github.com/topjohnwu/Magisk"
               target="_blank" moz-do-not-send="true">Magisk</a> module
             with some of my scripts for Android</td>
