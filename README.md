@@ -21,6 +21,14 @@ There are also some useful scripts for maintaining Magisk Modules in an adb shel
 Note that old versions of the Magisk modules are now in the sub directory [archive](Magisk_Modules/archive).
 
 ---
+**Update 23.12.2026**
+
+There is now a separate GitHub repository with the files for the **Magisk Module with comression tools**
+
+https://github.com/bnsmb/Magisk-Module-with-compression-tools-for-Android
+
+The GitHub repository also contains the ZIP file with the Magisk Module
+
 
 **Update 22.12.2026**
 
